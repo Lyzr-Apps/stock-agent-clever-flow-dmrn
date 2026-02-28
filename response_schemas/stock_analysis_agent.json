@@ -1,0 +1,54 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "69a27e0996ed232cfb0c7c6c",
+  "description": "Researches each stock in the user's watchlist for price movements, news sentiment, and fundamental metrics. Compiles a structured daily briefing.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_date": "string",
+    "market_summary": "string",
+    "stocks": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "current_price": "string",
+        "price_change_percent": "string",
+        "weekly_change_percent": "string",
+        "key_levels": "string",
+        "price_alert": "string",
+        "news_summary": "string",
+        "sentiment": "string",
+        "pe_ratio": "string",
+        "market_cap": "string",
+        "earnings_summary": "string",
+        "revenue": "string",
+        "recommendation": "string"
+      }
+    ],
+    "overall_outlook": "string"
+  },
+  "example_response": {
+    "report_date": "2026-02-28",
+    "market_summary": "Brief overview of overall market conditions",
+    "stocks": [
+      {
+        "ticker": "AAPL",
+        "company_name": "Apple Inc.",
+        "current_price": "$185.50",
+        "price_change_percent": "+1.2%",
+        "weekly_change_percent": "-0.5%",
+        "key_levels": "Support: $180, Resistance: $190",
+        "price_alert": "Approaching 52-week high",
+        "news_summary": "Summary of recent relevant news",
+        "sentiment": "Bullish",
+        "pe_ratio": "28.5",
+        "market_cap": "$2.9T",
+        "earnings_summary": "Beat Q4 estimates with EPS of $2.18 vs $2.10 expected",
+        "revenue": "$119.6B (Q4 2024)",
+        "recommendation": "Hold -- strong fundamentals but elevated valuation"
+      }
+    ],
+    "overall_outlook": "Overall portfolio outlook and key takeaways"
+  }
+}

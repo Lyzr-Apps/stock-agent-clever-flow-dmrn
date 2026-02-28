@@ -1,0 +1,54 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "69a27e0996ed232cfb0c7c6c",
+  "description": "Researches each stock in the user's watchlist for price movements, news sentiment, and fundamental metrics. Compiles a structured daily briefing. Uses Perplexity sonar-pro for real-time market data with built-in web search.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_date": "string",
+    "market_summary": "string",
+    "stocks": [
+      {
+        "ticker": "string",
+        "company_name": "string",
+        "current_price": "string",
+        "price_change_percent": "string",
+        "weekly_change_percent": "string",
+        "key_levels": "string",
+        "price_alert": "string",
+        "news_summary": "string",
+        "sentiment": "string",
+        "pe_ratio": "string",
+        "market_cap": "string",
+        "earnings_summary": "string",
+        "revenue": "string",
+        "recommendation": "string"
+      }
+    ],
+    "overall_outlook": "string"
+  },
+  "example_response": {
+    "report_date": "Date of the analysis report",
+    "market_summary": "Brief overview of overall market conditions",
+    "stocks": [
+      {
+        "ticker": "Stock ticker symbol",
+        "company_name": "Full company name",
+        "current_price": "Current stock price",
+        "price_change_percent": "Daily price change percentage",
+        "weekly_change_percent": "Weekly price change percentage",
+        "key_levels": "Key support and resistance levels",
+        "price_alert": "Any significant price alerts or level breaches",
+        "news_summary": "Summary of recent relevant news",
+        "sentiment": "Market sentiment analysis (Bullish/Bearish/Neutral)",
+        "pe_ratio": "Price to earnings ratio",
+        "market_cap": "Market capitalization",
+        "earnings_summary": "Recent earnings performance summary",
+        "revenue": "Latest revenue figures",
+        "recommendation": "Brief investment recommendation"
+      }
+    ],
+    "overall_outlook": "Overall portfolio outlook and key takeaways"
+  }
+}
